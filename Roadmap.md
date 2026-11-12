@@ -9,7 +9,7 @@ These extend the download flow that exists today, using yt-dlp only.
 | Feature | What it does | Issue | Status |
 |---|---|---|---|
 | [Clips](Clips) | Download a YouTube clip as just that part of the video, named with its start and end | [#25](https://github.com/Khryz-Navarro/ArgonStream/issues/25) | Planned |
-| [Playlists](Playlists) | Download a whole YouTube playlist, saved as a zip or a folder | [#26](https://github.com/Khryz-Navarro/ArgonStream/issues/26) | Planned |
+| [Playlists](Playlists) | Download a whole YouTube playlist, saved as a zip or a folder | [#26](https://github.com/Khryz-Navarro/ArgonStream/issues/26) | In progress: into a folder in [#40](https://github.com/Khryz-Navarro/ArgonStream/pull/40); the zip is next |
 | [GIFs from X](GIFs-from-X) | Recognize GIFs posted on X (Twitter) and save them as real `.gif` files | [#27](https://github.com/Khryz-Navarro/ArgonStream/issues/27) | Planned |
 
 ## Phase 2: Tools for files on your computer
